@@ -46,4 +46,4 @@ streamlit run app.py
 
 ## Live App
 
-- **Streamlit Cloud**: *(Add your live `https://*.streamlit.app` URL after deploying)*
+- **Streamlit Cloud**: *(https://titanic-eda-dashboard-gpjvbf6cb7dnx9bsvrwcag.streamlit.app/)*
